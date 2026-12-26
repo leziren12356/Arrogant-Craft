@@ -5,7 +5,7 @@
 ## 安装
 
 1. 备份要使用的存档，关闭游戏和服务器。准备 Minecraft 1.21.1、NeoForge 21.1.251、Java 21 和 Curios 9.5.1。要用任务书入口，还需 FTB Quests、FTB Library、FTB Teams、Architectury。开发时使用的 FTB Quests 为 2101.1.36。
-2. 将 [pack/](../pack/) 里的 `mods/` 和 `config/` **合并到实例根目录**。应当能看到 `mods/arrogant-modes-1.0.0.jar` 和 `config/ftbquests/quests/chapters/ac_mode.snbt`。保留原有任务章节。更新时只保留一份本模组 JAR。
+2. 从 [pack/](../pack/) 按原路径合并 `mods/arrogant-modes-1.0.0.jar` 和 `config/ftbquests/quests/chapters/ac_mode.snbt`。保留原有任务章节。更新时只保留一份本模组 JAR。`ac_loot.snbt` 和配套脚本属于[个人战利品阶段](loot-stages.md)，按该页说明单独安装。
 3. 联机时服务端和客户端安装同版本模组，服务端负责加载章节。首次放入或更新 JAR 后启动游戏。用 `/acmode status` 检查是否加载。
 
 完整科技配方需要 **机械动力、沉浸工程、新生魔艺、应用能源 2、末影接口、通用机械、龙之研究** 及各自前置。为避免缺少材料导致科技线卡死，这七个模组缺任意一个时只加载基础方案，保留原版配方改动、专属物品和战斗倍率。专家材料在基础方案下改用下界合金、下界之星等原版资源。正式开服请按完整组合安装。

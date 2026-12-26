@@ -1,0 +1,138 @@
+{
+	filename: "ac_loot"
+	group: ""
+	icon: { id: "minecraft:chest" }
+	id: "4ACD302600000001"
+	order_index: 3
+	title: "战利品阶段"
+	subtitle: ["科技和魔法任选一条。点箱子查看自动晋级条件。"]
+	autofocus_id: "4ACD302600000010"
+	images: [{
+		id: "4ACD302600000002"
+		image: "minecraft:textures/block/cyan_concrete.png"
+		x: 0.0d
+		y: 2.0d
+		width: 3.6d
+		height: 0.85d
+		hover: ["查询我的战利品阶段"]
+		text_on_image: true
+		text_inset: 10
+		text_shadow: true
+		position_locked: true
+		click_action: "run_command:/acstage status"
+	}]
+	quests: [
+		{
+			id: "4ACD302600000010"
+			title: "第一阶段 · 基础加工"
+			icon: { id: "minecraft:chest" }
+			subtitle: "开局即生效，勾选只表示已读"
+			description: [
+				"每人独立记录战利品阶段，与世界难度无关。新生成的宝箱和怪物战利品会读取你的阶段。已经生成的物品保持原样。"
+				""
+				"自动晋级任选一件，物品进入背包即可。"
+				"第二阶段 · AE2 压印器、末影接口合金炉或神秘学的魔灵同调宝石。"
+				"第三阶段 · 通用机械冶金灌注机、龙芯或等价交换暗物质。"
+				""
+				"也可以完成左右两侧的任务。左侧解锁第二阶段，右侧解锁第三阶段。上方走科技，下方走魔法。检测物品不消耗，记得领取奖励。"
+				"领取高阶奖励会补齐之前的阶段。领取低阶奖励不会降级。"
+			]
+			optional: true
+			tasks: [{ id: "4ACD302600000011", type: "checkmark" }]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "4ACD302600000020"
+			title: "科技 · 精密构件"
+			subtitle: "解锁第二阶段 · 自动化"
+			optional: true
+			tasks: [{
+				id: "4ACD302600000021"
+				type: "item"
+				item: { count: 1, id: "create:precision_mechanism" }
+				consume_items: false
+			}]
+			rewards: [{
+				id: "4ACD302600000022"
+				type: "command"
+				title: "解锁第二阶段 · 自动化"
+				command: "/acstage grant 2"
+				permission_level: 2
+				auto: "disabled"
+				team_reward: false
+			}]
+			x: -2.0d
+			y: -1.1d
+		}
+		{
+			id: "4ACD302600000030"
+			title: "魔法 · 附魔装置"
+			subtitle: "解锁第二阶段 · 自动化"
+			optional: true
+			tasks: [{
+				id: "4ACD302600000031"
+				type: "item"
+				item: { count: 1, id: "ars_nouveau:enchanting_apparatus" }
+				consume_items: false
+			}]
+			rewards: [{
+				id: "4ACD302600000032"
+				type: "command"
+				title: "解锁第二阶段 · 自动化"
+				command: "/acstage grant 2"
+				permission_level: 2
+				auto: "disabled"
+				team_reward: false
+			}]
+			x: -2.0d
+			y: 1.1d
+		}
+		{
+			id: "4ACD302600000040"
+			title: "科技 · 分子装配室"
+			subtitle: "解锁第三阶段 · 高级材料"
+			optional: true
+			tasks: [{
+				id: "4ACD302600000041"
+				type: "item"
+				item: { count: 1, id: "ae2:molecular_assembler" }
+				consume_items: false
+			}]
+			rewards: [{
+				id: "4ACD302600000042"
+				type: "command"
+				title: "解锁第三阶段 · 高级材料"
+				command: "/acstage grant 3"
+				permission_level: 2
+				auto: "disabled"
+				team_reward: false
+			}]
+			x: 2.0d
+			y: -1.1d
+		}
+		{
+			id: "4ACD302600000050"
+			title: "魔法 · 存储促动器基座"
+			subtitle: "解锁第三阶段 · 高级材料"
+			optional: true
+			tasks: [{
+				id: "4ACD302600000051"
+				type: "item"
+				item: { count: 1, id: "occultism:storage_controller_base" }
+				consume_items: false
+			}]
+			rewards: [{
+				id: "4ACD302600000052"
+				type: "command"
+				title: "解锁第三阶段 · 高级材料"
+				command: "/acstage grant 3"
+				permission_level: 2
+				auto: "disabled"
+				team_reward: false
+			}]
+			x: 2.0d
+			y: 1.1d
+		}
+	]
+}
