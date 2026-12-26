@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aca",
+    "psp",
+    "aca"
+  ],
+  "key": {
+    "a": { "item": "mekanism:alloy_infused" },
+    "c": { "item": "mekanism:basic_control_circuit" },
+    "p": { "item": "create:mechanical_press" },
+    "s": { "item": "mekanism:steel_casing" }
+  },
+  "result": {
+    "count": 1,
+    "id": "mekanism:crusher"
+  }
+}

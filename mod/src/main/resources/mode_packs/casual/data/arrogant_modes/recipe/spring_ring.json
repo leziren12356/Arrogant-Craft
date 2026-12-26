@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "i i",
+    " i "
+  ],
+  "key": {
+    "a": { "item": "arrogant_modes:spring_crystal" },
+    "i": { "item": "minecraft:iron_nugget" }
+  },
+  "result": {
+    "count": 1,
+    "id": "arrogant_modes:spring_ring"
+  }
+}

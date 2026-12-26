@@ -1,0 +1,6 @@
+mod/** text=auto eol=lf
+mod/gradlew.bat text eol=crlf
+pack/**/*.snbt text eol=lf
+tools/*.py text eol=lf
+*.jar binary
+*.png binary

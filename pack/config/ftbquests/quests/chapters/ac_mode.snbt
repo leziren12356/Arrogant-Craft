@@ -1,0 +1,110 @@
+{
+	filename: "ac_mode"
+	group: ""
+	icon: { id: "minecraft:compass" }
+	id: "4ACD301500000001"
+	autofocus_id: "4ACD301500000012"
+	order_index: 2
+	title: "难度选择"
+	subtitle: ["点书本看规则，点色块切换整个世界的模式。"]
+	images: [
+		{
+			id: "4ACD301500000010"
+			image: "minecraft:textures/block/gray_concrete.png"
+			x: 0.6d
+			y: -1.35d
+			width: 5.6d
+			height: 0.96d
+			hover: ["点击下方色块直接切换全服难度", "仅限单人房主或管理员"]
+			text_on_image: true
+			text_inset: 11
+			text_shadow: true
+			position_locked: true
+		}
+		{
+			id: "4ACD301500000011"
+			image: "minecraft:textures/block/green_concrete.png"
+			x: -2.35d
+			y: 0.0d
+			width: 2.1d
+			height: 1.2d
+			hover: ["休闲", "简化配方"]
+			text_on_image: true
+			text_inset: 12
+			text_shadow: true
+			position_locked: true
+			click_action: "run_command:/acmode casual"
+		}
+		{
+			id: "4ACD301500000012"
+			image: "minecraft:textures/block/blue_concrete.png"
+			x: 0.0d
+			y: 0.0d
+			width: 2.1d
+			height: 1.2d
+			hover: ["经典", "标准配方"]
+			text_on_image: true
+			text_inset: 12
+			text_shadow: true
+			position_locked: true
+			click_action: "run_command:/acmode classic"
+		}
+		{
+			id: "4ACD301500000013"
+			image: "minecraft:textures/block/red_concrete.png"
+			x: 2.35d
+			y: 0.0d
+			width: 2.1d
+			height: 1.2d
+			hover: ["专家", "多步加工"]
+			text_on_image: true
+			text_inset: 12
+			text_shadow: true
+			position_locked: true
+			click_action: "run_command:/acmode expert"
+		}
+		{
+			id: "4ACD301500000014"
+			image: "minecraft:textures/block/cyan_concrete.png"
+			x: 0.0d
+			y: 1.3d
+			width: 3.2d
+			height: 0.8d
+			hover: ["查询当前模式"]
+			text_on_image: true
+			text_inset: 13
+			text_shadow: true
+			position_locked: true
+			click_action: "run_command:/acmode status"
+		}
+	]
+	quests: [{
+		id: "4ACD301500000002"
+		icon: { id: "minecraft:book" }
+		title: "如何选择难度"
+		subtitle: "同一世界的所有玩家共用一种模式"
+		description: [
+			"点彩色按钮可直接切换。只有单人房主或权限等级至少为 2 的管理员可以操作。所有人都能点下方按钮查询模式。"
+			""
+			"休闲  /acmode casual"
+			"普通敌人生命 ×0.75，伤害 ×0.70。配方更简单，能以较低成本制作强力材料和饰品。"
+			""
+			"经典  /acmode classic"
+			"默认模式。普通敌人生命和伤害维持原值，使用标准配方。"
+			""
+			"专家  /acmode expert"
+			"普通敌人生命 ×1.50，伤害 ×1.30。配方需要更多加工步骤，专属材料和饰品造价高、效果强。"
+			""
+			"这些倍率不影响首领。切换时会自动刷新配方，请等待聊天栏提示成功，无需手动重载。也可以输入 /acmode status 查询。"
+			""
+			"勾选只表示已读，随时可以返回本章再次切换。"
+		]
+		optional: true
+		tasks: [{
+			id: "4ACD301500000003"
+			type: "checkmark"
+		}]
+		x: -2.8d
+		y: -1.35d
+	}]
+}

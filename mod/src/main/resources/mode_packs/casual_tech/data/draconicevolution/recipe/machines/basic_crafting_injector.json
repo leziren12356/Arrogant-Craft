@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " D ",
+    "BaB",
+    " I "
+  ],
+  "key": {
+    "B": { "item": "minecraft:stone" },
+    "D": { "item": "minecraft:diamond" },
+    "I": { "item": "minecraft:iron_ingot" },
+    "a": { "item": "draconicevolution:draconium_core" }
+  },
+  "result": {
+    "count": 1,
+    "id": "draconicevolution:basic_crafting_injector"
+  }
+}

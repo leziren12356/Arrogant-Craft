@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "KKK",
+    "RVZ",
+    "KKK"
+  ],
+  "key": {
+    "K": { "item": "minecraft:cobblestone" },
+    "R": { "item": "minecraft:redstone" },
+    "V": { "item": "minecraft:glass" },
+    "Z": { "item": "minecraft:lapis_lazuli" }
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:observer"
+  }
+}

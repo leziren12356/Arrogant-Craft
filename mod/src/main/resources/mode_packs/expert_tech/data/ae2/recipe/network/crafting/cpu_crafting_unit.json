@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "bab",
+    "clc",
+    "bab"
+  ],
+  "key": {
+    "a": { "item": "ae2:calculation_processor" },
+    "b": { "item": "enderio:energetic_alloy_ingot" },
+    "c": { "item": "ae2:fluix_glass_cable" },
+    "l": { "item": "ae2:logic_processor" }
+  },
+  "result": {
+    "count": 1,
+    "id": "ae2:crafting_unit"
+  }
+}

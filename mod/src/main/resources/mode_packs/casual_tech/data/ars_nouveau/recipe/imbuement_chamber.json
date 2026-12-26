@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PgP",
+    "P P",
+    "PgP"
+  ],
+  "key": {
+    "P": { "tag": "minecraft:planks" },
+    "g": { "item": "minecraft:gold_nugget" }
+  },
+  "result": {
+    "count": 1,
+    "id": "ars_nouveau:imbuement_chamber"
+  }
+}

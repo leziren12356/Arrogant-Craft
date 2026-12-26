@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "vav",
+    "c c",
+    "vav"
+  ],
+  "key": {
+    "a": { "item": "ae2:engineering_processor" },
+    "c": { "item": "ae2:fluix_glass_cable" },
+    "v": { "item": "enderio:void_chassis" }
+  },
+  "result": {
+    "count": 1,
+    "id": "ae2:drive"
+  }
+}

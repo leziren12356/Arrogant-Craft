@@ -1,0 +1,81 @@
+import groovy.json.JsonSlurper
+
+plugins {
+    id 'java'
+}
+
+version = '1.0.0'
+group = 'dev.arrogant.modes'
+
+// Compile against the exact NeoForge 1.21.1 installation, without downloading
+// Minecraft or putting its libraries, mappings or third-party mods in our jar.
+def mcHome = file(findProperty('mcHome') ?: System.getenv('MINECRAFT_HOME') ?: '.minecraft')
+def mcVersion = findProperty('mcVersion') ?: 'neoforge-21.1.251'
+def libraries = new File(mcHome, 'libraries')
+def install = { String relative ->
+    def jar = new File(libraries, relative)
+    if (!jar.isFile()) throw new GradleException("Missing game library: ${jar.name}. Install and launch NeoForge 21.1.251 first.")
+    jar
+}
+def gameClasspath = providers.provider {
+    def neo = 'net/neoforged/neoforge/21.1.251/neoforge-21.1.251'
+    def client = 'net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430'
+    def paths = [install(neo + '-client.jar'), install(neo + '-universal.jar'), install(client + '-srg.jar')]
+    def profile = mcVersion
+    def visited = [] as Set
+    while (profile && visited.add(profile)) {
+        def meta = new File(mcHome, "versions/${profile}/${profile}.json")
+        if (!meta.isFile()) throw new GradleException("Missing version ${profile}. Set -PmcHome and -PmcVersion.")
+        def json = new JsonSlurper().parse(meta, 'UTF-8')
+        json.libraries.each { lib ->
+            def path = lib.downloads?.artifact?.path
+            if (path && !path.contains('natives-')) {
+                def jar = new File(libraries, path)
+                if (jar.isFile()) paths.add(jar)
+            }
+        }
+        profile = json.inheritsFrom
+    }
+    def curios = findProperty('curiosJar') ? file(property('curiosJar')) :
+        new File(mcHome, "versions/${mcVersion}/mods/curios-neoforge-9.5.1+1.21.1.jar")
+    if (!curios.isFile()) throw new GradleException('Set -PcuriosJar to Curios 9.5.1 for NeoForge 1.21.1.')
+    paths.add(curios)
+    paths.unique()
+}
+
+dependencies {
+    compileOnly files(gameClasspath)
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 21
+    options.encoding = 'UTF-8'
+    options.compilerArgs += ['-proc:none']
+    if (project.hasProperty('javacPath')) {
+        options.fork = true
+        options.forkOptions.executable = file(project.property('javacPath')).absolutePath
+    }
+}
+tasks.withType(Jar).configureEach {
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}
+
+// Dependency-free checks for isolated world settings and optional pack selection.
+sourceSets {
+    smoke {
+        compileClasspath += sourceSets.main.output + files(gameClasspath)
+        runtimeClasspath += compileClasspath
+    }
+}
+
+tasks.register('modeChecks', JavaExec) {
+    dependsOn smokeClasses
+    classpath = sourceSets.smoke.runtimeClasspath
+    mainClass = 'dev.arrogant.modes.ModeChecks'
+    if (project.hasProperty('javacPath')) {
+        def javac = file(project.property('javacPath'))
+        executable = new File(javac.parentFile, javac.name.replace('javac', 'java'))
+    }
+}
+check.dependsOn modeChecks

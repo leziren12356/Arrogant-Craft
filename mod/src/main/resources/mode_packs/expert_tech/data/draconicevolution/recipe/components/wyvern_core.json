@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bUb",
+    "aba"
+  ],
+  "key": {
+    "U": { "item": "minecraft:nether_star" },
+    "a": { "item": "mekanism:ultimate_control_circuit" },
+    "b": { "item": "draconicevolution:draconium_core" }
+  },
+  "result": {
+    "count": 1,
+    "id": "draconicevolution:wyvern_core"
+  }
+}

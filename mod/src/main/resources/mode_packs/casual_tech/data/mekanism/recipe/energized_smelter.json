@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " c ",
+    "VsV",
+    " c "
+  ],
+  "key": {
+    "V": { "item": "minecraft:glass" },
+    "c": { "item": "mekanism:basic_control_circuit" },
+    "s": { "item": "mekanism:steel_casing" }
+  },
+  "result": {
+    "count": 1,
+    "id": "mekanism:energized_smelter"
+  }
+}

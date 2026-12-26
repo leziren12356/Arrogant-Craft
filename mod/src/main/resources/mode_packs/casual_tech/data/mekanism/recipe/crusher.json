@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " c ",
+    "tst",
+    " c "
+  ],
+  "key": {
+    "c": { "item": "mekanism:basic_control_circuit" },
+    "s": { "item": "mekanism:steel_casing" },
+    "t": { "item": "minecraft:flint" }
+  },
+  "result": {
+    "count": 1,
+    "id": "mekanism:crusher"
+  }
+}

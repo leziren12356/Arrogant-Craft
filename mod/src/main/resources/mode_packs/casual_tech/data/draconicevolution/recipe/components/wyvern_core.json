@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bUb",
+    " a "
+  ],
+  "key": {
+    "U": { "item": "minecraft:nether_star" },
+    "a": { "item": "draconicevolution:draconium_ingot" },
+    "b": { "item": "draconicevolution:draconium_core" }
+  },
+  "result": {
+    "count": 1,
+    "id": "draconicevolution:wyvern_core"
+  }
+}

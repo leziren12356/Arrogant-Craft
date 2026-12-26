@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "NUN",
+    "beb",
+    "NUN"
+  ],
+  "key": {
+    "N": { "item": "minecraft:netherite_ingot" },
+    "U": { "item": "minecraft:nether_star" },
+    "b": { "item": "minecraft:beacon" },
+    "e": { "item": "minecraft:end_crystal" }
+  },
+  "result": {
+    "count": 1,
+    "id": "arrogant_modes:chaos_crystal"
+  }
+}

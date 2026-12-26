@@ -1,0 +1,21 @@
+{
+  "tooltip.arrogant_modes.casual": "仅限休闲模式",
+  "tooltip.arrogant_modes.expert": "仅限专家模式",
+  "tooltip.arrogant_modes.inactive": "当前模式无法使用",
+  "item.arrogant_modes.dawn_alloy": "晨曦合金",
+  "item.arrogant_modes.dawn_alloy.description": "副手攻击伤害 +3，佩戴晨曦之戒时失效。",
+  "item.arrogant_modes.spring_crystal": "涌泉晶体",
+  "item.arrogant_modes.spring_crystal.description": "副手最大生命值 +8，佩戴涌泉之戒时失效。",
+  "item.arrogant_modes.dawn_ring": "晨曦之戒",
+  "item.arrogant_modes.dawn_ring.description": "佩戴时攻击伤害 +6，攻击速度 +20%。同名戒指不叠加。",
+  "item.arrogant_modes.spring_ring": "涌泉之戒",
+  "item.arrogant_modes.spring_ring.description": "佩戴时最大生命值 +16，护甲 +6。同名戒指不叠加。",
+  "item.arrogant_modes.singularity_alloy": "奇点合金",
+  "item.arrogant_modes.singularity_alloy.description": "副手攻击伤害 +30，佩戴奇点之戒时失效。",
+  "item.arrogant_modes.chaos_crystal": "混沌棱晶",
+  "item.arrogant_modes.chaos_crystal.description": "副手最大生命值 +32，佩戴混沌之戒时失效。",
+  "item.arrogant_modes.singularity_ring": "奇点之戒",
+  "item.arrogant_modes.singularity_ring.description": "佩戴时攻击伤害 +80，攻击速度 +70%。同名戒指不叠加。",
+  "item.arrogant_modes.chaos_ring": "混沌之戒",
+  "item.arrogant_modes.chaos_ring.description": "佩戴时最大生命值 +80，护甲 +20，盔甲韧性 +12。同名戒指不叠加。"
+}

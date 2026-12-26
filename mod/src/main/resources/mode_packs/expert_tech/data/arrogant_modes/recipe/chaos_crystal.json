@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "wpw",
+    "bcb",
+    "wpw"
+  ],
+  "key": {
+    "b": { "item": "ae2:singularity" },
+    "c": { "item": "draconicevolution:chaotic_core" },
+    "p": { "item": "mekanism:pellet_polonium" },
+    "w": { "item": "draconicevolution:awakened_draconium_ingot" }
+  },
+  "result": {
+    "count": 1,
+    "id": "arrogant_modes:chaos_crystal"
+  }
+}

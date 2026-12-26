@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    " r ",
+    "BRB"
+  ],
+  "key": {
+    "B": { "item": "minecraft:stone" },
+    "R": { "item": "minecraft:redstone" },
+    "r": { "item": "minecraft:redstone_torch" }
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:repeater"
+  }
+}

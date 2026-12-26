@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " F ",
+    "IvI",
+    " F "
+  ],
+  "key": {
+    "F": { "item": "minecraft:furnace" },
+    "I": { "item": "minecraft:iron_ingot" },
+    "v": { "item": "enderio:void_chassis" }
+  },
+  "result": {
+    "count": 1,
+    "id": "enderio:alloy_smelter"
+  }
+}

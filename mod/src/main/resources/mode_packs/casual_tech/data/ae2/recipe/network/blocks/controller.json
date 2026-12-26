@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BfB",
+    "sas",
+    "BfB"
+  ],
+  "key": {
+    "B": { "item": "minecraft:stone" },
+    "a": { "item": "ae2:engineering_processor" },
+    "f": { "item": "ae2:fluix_crystal" },
+    "s": { "item": "arrogant_modes:spring_crystal" }
+  },
+  "result": {
+    "count": 1,
+    "id": "ae2:controller"
+  }
+}

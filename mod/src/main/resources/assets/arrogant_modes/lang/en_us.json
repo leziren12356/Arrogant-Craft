@@ -1,0 +1,21 @@
+{
+  "tooltip.arrogant_modes.casual": "Casual mode only",
+  "tooltip.arrogant_modes.expert": "Expert mode only",
+  "tooltip.arrogant_modes.inactive": "Inactive in this mode",
+  "item.arrogant_modes.dawn_alloy": "Dawn Alloy",
+  "item.arrogant_modes.dawn_alloy.description": "Offhand +3 attack damage unless wearing a Dawn Ring.",
+  "item.arrogant_modes.spring_crystal": "Spring Crystal",
+  "item.arrogant_modes.spring_crystal.description": "Offhand +8 max health unless wearing a Spring Ring.",
+  "item.arrogant_modes.dawn_ring": "Dawn Ring",
+  "item.arrogant_modes.dawn_ring.description": "+6 attack damage, +20% attack speed. Duplicates do not stack.",
+  "item.arrogant_modes.spring_ring": "Spring Ring",
+  "item.arrogant_modes.spring_ring.description": "+16 max health, +6 armor. Duplicates do not stack.",
+  "item.arrogant_modes.singularity_alloy": "Singularity Alloy",
+  "item.arrogant_modes.singularity_alloy.description": "Offhand +30 attack damage unless wearing a Singularity Ring.",
+  "item.arrogant_modes.chaos_crystal": "Chaos Prism",
+  "item.arrogant_modes.chaos_crystal.description": "Offhand +32 max health unless wearing a Chaos Ring.",
+  "item.arrogant_modes.singularity_ring": "Singularity Ring",
+  "item.arrogant_modes.singularity_ring.description": "+80 attack damage, +70% attack speed. Duplicates do not stack.",
+  "item.arrogant_modes.chaos_ring": "Chaos Ring",
+  "item.arrogant_modes.chaos_ring.description": "+80 max health, +20 armor, +12 armor toughness. Duplicates do not stack."
+}

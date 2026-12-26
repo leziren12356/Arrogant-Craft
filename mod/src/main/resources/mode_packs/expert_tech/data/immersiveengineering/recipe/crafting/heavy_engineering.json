@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bCb",
+    "aba"
+  ],
+  "key": {
+    "C": { "item": "create:precision_mechanism" },
+    "a": { "item": "immersiveengineering:sheetmetal_steel" },
+    "b": { "item": "immersiveengineering:component_steel" }
+  },
+  "result": {
+    "count": 2,
+    "id": "immersiveengineering:heavy_engineering"
+  }
+}

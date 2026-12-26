@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "wuw",
+    "bsb",
+    "wuw"
+  ],
+  "key": {
+    "b": { "item": "draconicevolution:wyvern_core" },
+    "s": { "item": "ae2:singularity" },
+    "u": { "item": "mekanism:ultimate_control_circuit" },
+    "w": { "item": "draconicevolution:draconium_ingot" }
+  },
+  "result": {
+    "count": 1,
+    "id": "arrogant_modes:singularity_alloy"
+  }
+}

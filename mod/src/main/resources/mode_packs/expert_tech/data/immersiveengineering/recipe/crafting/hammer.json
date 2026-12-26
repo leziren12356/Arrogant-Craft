@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CIW",
+    " SI",
+    "S  "
+  ],
+  "key": {
+    "C": { "item": "minecraft:copper_ingot" },
+    "I": { "item": "minecraft:iron_ingot" },
+    "S": { "item": "minecraft:stick" },
+    "W": { "item": "minecraft:string" }
+  },
+  "result": {
+    "count": 1,
+    "id": "immersiveengineering:hammer"
+  }
+}

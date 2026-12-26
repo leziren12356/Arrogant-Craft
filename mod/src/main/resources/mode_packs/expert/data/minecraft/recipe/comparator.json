@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    " r ",
+    "rQr",
+    "YGY"
+  ],
+  "key": {
+    "G": { "item": "minecraft:gold_ingot" },
+    "Q": { "item": "minecraft:quartz" },
+    "Y": { "item": "minecraft:smooth_stone" },
+    "r": { "item": "minecraft:redstone_torch" }
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:comparator"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "btb",
+    "rar",
+    " T "
+  ],
+  "key": {
+    "T": { "item": "minecraft:crafting_table" },
+    "a": { "item": "create:brass_casing" },
+    "b": { "item": "create:brass_sheet" },
+    "r": { "item": "create:precision_mechanism" },
+    "t": { "item": "create:electron_tube" }
+  },
+  "result": {
+    "count": 2,
+    "id": "create:mechanical_crafter"
+  }
+}

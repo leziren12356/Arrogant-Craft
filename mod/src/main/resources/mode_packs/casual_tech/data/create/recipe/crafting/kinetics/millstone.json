@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "w",
+    "a",
+    "K"
+  ],
+  "key": {
+    "K": { "item": "minecraft:cobblestone" },
+    "a": { "item": "create:andesite_alloy" },
+    "w": { "item": "create:cogwheel" }
+  },
+  "result": {
+    "count": 1,
+    "id": "create:millstone"
+  }
+}

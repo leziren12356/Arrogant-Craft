@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BBB",
+    "gag",
+    "BBB"
+  ],
+  "key": {
+    "B": { "item": "minecraft:stone" },
+    "a": { "item": "ars_nouveau:source_gem" },
+    "g": { "item": "minecraft:gold_nugget" }
+  },
+  "result": {
+    "count": 1,
+    "id": "ars_nouveau:arcane_core"
+  }
+}

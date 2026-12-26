@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "asa",
+    "ADA",
+    "asa"
+  ],
+  "key": {
+    "A": { "item": "immersiveengineering:component_steel" },
+    "D": { "item": "minecraft:diamond" },
+    "a": { "item": "ars_nouveau:source_gem" },
+    "s": { "item": "ars_nouveau:sourcestone" }
+  },
+  "result": {
+    "count": 1,
+    "id": "ars_nouveau:enchanting_apparatus"
+  }
+}

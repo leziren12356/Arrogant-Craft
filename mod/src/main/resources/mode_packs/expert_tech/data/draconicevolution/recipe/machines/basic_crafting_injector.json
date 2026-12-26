@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "DaD",
+    "bsb",
+    "BBB"
+  ],
+  "key": {
+    "B": { "item": "minecraft:stone" },
+    "D": { "item": "minecraft:diamond" },
+    "a": { "item": "draconicevolution:draconium_core" },
+    "b": { "item": "mekanism:alloy_atomic" },
+    "s": { "item": "mekanism:steel_casing" }
+  },
+  "result": {
+    "count": 1,
+    "id": "draconicevolution:basic_crafting_injector"
+  }
+}

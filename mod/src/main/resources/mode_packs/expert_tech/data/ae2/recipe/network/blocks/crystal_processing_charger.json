@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "l  ",
+    "aba"
+  ],
+  "key": {
+    "a": { "tag": "c:ingots/steel" },
+    "b": { "item": "create:brass_ingot" },
+    "l": { "item": "immersiveengineering:light_engineering" }
+  },
+  "result": {
+    "count": 1,
+    "id": "ae2:charger"
+  }
+}

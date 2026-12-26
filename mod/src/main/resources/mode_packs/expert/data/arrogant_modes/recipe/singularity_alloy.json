@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BNB",
+    "UdU",
+    "BNB"
+  ],
+  "key": {
+    "B": { "item": "minecraft:obsidian" },
+    "N": { "item": "minecraft:netherite_ingot" },
+    "U": { "item": "minecraft:nether_star" },
+    "d": { "item": "minecraft:diamond_block" }
+  },
+  "result": {
+    "count": 1,
+    "id": "arrogant_modes:singularity_alloy"
+  }
+}

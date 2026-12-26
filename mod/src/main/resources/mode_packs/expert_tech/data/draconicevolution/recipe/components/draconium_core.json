@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ava",
+    "bDb",
+    "ava"
+  ],
+  "key": {
+    "D": { "item": "minecraft:diamond" },
+    "a": { "item": "draconicevolution:draconium_ingot" },
+    "b": { "item": "mekanism:elite_control_circuit" },
+    "v": { "item": "enderio:vibrant_alloy_ingot" }
+  },
+  "result": {
+    "count": 1,
+    "id": "draconicevolution:draconium_core"
+  }
+}

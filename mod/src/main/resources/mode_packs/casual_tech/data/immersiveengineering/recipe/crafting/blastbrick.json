@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " X ",
+    "XMX",
+    " X "
+  ],
+  "key": {
+    "M": { "item": "minecraft:magma_block" },
+    "X": { "item": "minecraft:nether_brick" }
+  },
+  "result": {
+    "count": 6,
+    "id": "immersiveengineering:blastbrick"
+  }
+}

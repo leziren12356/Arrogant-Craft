@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "sfs",
+    "apa",
+    "ofo"
+  ],
+  "key": {
+    "a": { "item": "ae2:engineering_processor" },
+    "f": { "item": "ae2:fluix_crystal" },
+    "o": { "item": "enderio:octadic_capacitor" },
+    "p": { "item": "create:precision_mechanism" },
+    "s": { "item": "ae2:smooth_sky_stone_block" }
+  },
+  "result": {
+    "count": 1,
+    "id": "ae2:controller"
+  }
+}

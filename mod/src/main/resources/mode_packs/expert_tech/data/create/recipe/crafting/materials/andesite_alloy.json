@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "pa",
+    "ap"
+  ],
+  "key": {
+    "a": { "item": "minecraft:andesite" },
+    "p": { "tag": "c:ingots/iron" }
+  },
+  "result": {
+    "count": 1,
+    "id": "create:andesite_alloy"
+  }
+}

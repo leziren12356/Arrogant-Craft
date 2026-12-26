@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aCC",
+    "T f"
+  ],
+  "key": {
+    "C": { "tag": "immersiveengineering:treated_wood_slab" },
+    "T": { "item": "immersiveengineering:craftingtable" },
+    "a": { "item": "immersiveengineering:component_iron" },
+    "f": { "item": "immersiveengineering:treated_fence" }
+  },
+  "result": {
+    "count": 1,
+    "id": "immersiveengineering:workbench"
+  }
+}

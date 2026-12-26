@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " J ",
+    "JsJ",
+    " J "
+  ],
+  "key": {
+    "J": { "item": "minecraft:brick" },
+    "s": { "item": "minecraft:sandstone" }
+  },
+  "result": {
+    "count": 6,
+    "id": "immersiveengineering:cokebrick"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "sgs",
+    "aoa",
+    "sgs"
+  ],
+  "key": {
+    "a": { "item": "ae2:logic_processor" },
+    "g": { "item": "ae2:quartz_glass" },
+    "o": { "item": "mekanism:ingot_osmium" },
+    "s": { "item": "enderio:dark_steel_ingot" }
+  },
+  "result": {
+    "count": 1,
+    "id": "mekanism:steel_casing"
+  }
+}

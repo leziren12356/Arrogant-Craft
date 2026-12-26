@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IPP",
+    "T S"
+  ],
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "P": { "tag": "minecraft:planks" },
+    "S": { "item": "minecraft:stick" },
+    "T": { "item": "minecraft:crafting_table" }
+  },
+  "result": {
+    "count": 1,
+    "id": "immersiveengineering:workbench"
+  }
+}

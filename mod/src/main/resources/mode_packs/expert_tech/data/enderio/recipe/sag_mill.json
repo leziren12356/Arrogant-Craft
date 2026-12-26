@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ata",
+    "IvI",
+    "OpO"
+  ],
+  "key": {
+    "I": { "item": "immersiveengineering:component_steel" },
+    "O": { "item": "minecraft:obsidian" },
+    "a": { "item": "immersiveengineering:light_engineering" },
+    "p": { "item": "minecraft:piston" },
+    "t": { "item": "minecraft:flint" },
+    "v": { "item": "enderio:void_chassis" }
+  },
+  "result": {
+    "count": 1,
+    "id": "enderio:sag_mill"
+  }
+}

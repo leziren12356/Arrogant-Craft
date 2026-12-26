@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bCb",
+    "aba"
+  ],
+  "key": {
+    "C": { "item": "create:shaft" },
+    "a": { "item": "immersiveengineering:sheetmetal_iron" },
+    "b": { "item": "immersiveengineering:component_iron" }
+  },
+  "result": {
+    "count": 3,
+    "id": "immersiveengineering:light_engineering"
+  }
+}

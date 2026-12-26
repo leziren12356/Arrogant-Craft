@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " V ",
+    "aTf",
+    " V "
+  ],
+  "key": {
+    "T": { "item": "minecraft:crafting_table" },
+    "V": { "item": "minecraft:glass" },
+    "a": { "item": "ae2:annihilation_core" },
+    "f": { "item": "ae2:formation_core" }
+  },
+  "result": {
+    "count": 1,
+    "id": "ae2:molecular_assembler"
+  }
+}

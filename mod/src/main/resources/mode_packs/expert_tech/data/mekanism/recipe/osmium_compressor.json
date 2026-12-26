@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aca",
+    "bsb",
+    "aca"
+  ],
+  "key": {
+    "a": { "item": "mekanism:alloy_infused" },
+    "b": { "item": "enderio:energetic_alloy_ingot" },
+    "c": { "item": "mekanism:advanced_control_circuit" },
+    "s": { "item": "mekanism:steel_casing" }
+  },
+  "result": {
+    "count": 1,
+    "id": "mekanism:osmium_compressor"
+  }
+}

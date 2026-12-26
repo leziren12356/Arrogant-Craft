@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " Z ",
+    "GaG",
+    " Z "
+  ],
+  "key": {
+    "G": { "item": "minecraft:gold_ingot" },
+    "Z": { "item": "minecraft:lapis_lazuli" },
+    "a": { "item": "ars_nouveau:source_gem" }
+  },
+  "result": {
+    "count": 1,
+    "id": "ars_nouveau:enchanting_apparatus"
+  }
+}

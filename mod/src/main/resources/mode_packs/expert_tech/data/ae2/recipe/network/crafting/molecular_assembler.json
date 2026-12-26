@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "bgb",
+    "apf",
+    "bgb"
+  ],
+  "key": {
+    "a": { "item": "ae2:annihilation_core" },
+    "b": { "item": "enderio:energetic_alloy_ingot" },
+    "f": { "item": "ae2:formation_core" },
+    "g": { "item": "ae2:quartz_glass" },
+    "p": { "item": "create:mechanical_crafter" }
+  },
+  "result": {
+    "count": 1,
+    "id": "ae2:molecular_assembler"
+  }
+}

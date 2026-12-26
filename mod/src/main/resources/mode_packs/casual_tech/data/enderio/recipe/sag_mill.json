@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " t ",
+    "IvI",
+    " p "
+  ],
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "p": { "item": "minecraft:piston" },
+    "t": { "item": "minecraft:flint" },
+    "v": { "item": "enderio:void_chassis" }
+  },
+  "result": {
+    "count": 1,
+    "id": "enderio:sag_mill"
+  }
+}

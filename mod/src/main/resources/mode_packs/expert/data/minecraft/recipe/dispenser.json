@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "KKK",
+    "CbC",
+    "KRK"
+  ],
+  "key": {
+    "C": { "item": "minecraft:copper_ingot" },
+    "K": { "item": "minecraft:cobblestone" },
+    "R": { "item": "minecraft:redstone" },
+    "b": { "item": "minecraft:bow" }
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:dispenser"
+  }
+}

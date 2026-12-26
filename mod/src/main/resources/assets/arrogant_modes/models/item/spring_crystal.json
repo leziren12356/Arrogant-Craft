@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "arrogant_modes:item/spring_crystal"
+  }
+}

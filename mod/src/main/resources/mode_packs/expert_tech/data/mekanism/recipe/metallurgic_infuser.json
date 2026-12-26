@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "afa",
+    "lol",
+    "afa"
+  ],
+  "key": {
+    "a": { "item": "ae2:engineering_processor" },
+    "f": { "item": "minecraft:blast_furnace" },
+    "l": { "item": "immersiveengineering:heavy_engineering" },
+    "o": { "item": "mekanism:ingot_osmium" }
+  },
+  "result": {
+    "count": 1,
+    "id": "mekanism:metallurgic_infuser"
+  }
+}

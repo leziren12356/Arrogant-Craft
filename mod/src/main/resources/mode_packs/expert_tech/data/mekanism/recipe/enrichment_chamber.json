@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aca",
+    "lsl",
+    "aca"
+  ],
+  "key": {
+    "a": { "item": "mekanism:alloy_infused" },
+    "c": { "item": "mekanism:basic_control_circuit" },
+    "l": { "item": "ae2:calculation_processor" },
+    "s": { "item": "mekanism:steel_casing" }
+  },
+  "result": {
+    "count": 1,
+    "id": "mekanism:enrichment_chamber"
+  }
+}

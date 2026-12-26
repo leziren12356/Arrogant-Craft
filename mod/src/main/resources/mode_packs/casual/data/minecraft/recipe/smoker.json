@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " P ",
+    "PFP",
+    " P "
+  ],
+  "key": {
+    "F": { "item": "minecraft:furnace" },
+    "P": { "tag": "minecraft:planks" }
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:smoker"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IVI",
+    "VoV",
+    "IVI"
+  ],
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "V": { "item": "minecraft:glass" },
+    "o": { "item": "mekanism:ingot_osmium" }
+  },
+  "result": {
+    "count": 1,
+    "id": "mekanism:steel_casing"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "apa",
+    "c l",
+    "apa"
+  ],
+  "key": {
+    "a": { "tag": "c:ingots/steel" },
+    "c": { "item": "enderio:conductive_alloy_ingot" },
+    "l": { "item": "immersiveengineering:light_engineering" },
+    "p": { "item": "minecraft:piston" }
+  },
+  "result": {
+    "count": 1,
+    "id": "ae2:inscriber"
+  }
+}

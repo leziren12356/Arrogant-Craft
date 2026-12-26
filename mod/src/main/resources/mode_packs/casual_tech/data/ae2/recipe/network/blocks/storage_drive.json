@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IaI",
+    "V V",
+    "III"
+  ],
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "V": { "item": "minecraft:glass" },
+    "a": { "item": "ae2:engineering_processor" }
+  },
+  "result": {
+    "count": 1,
+    "id": "ae2:drive"
+  }
+}

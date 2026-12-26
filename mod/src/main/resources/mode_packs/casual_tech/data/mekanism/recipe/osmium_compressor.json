@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " c ",
+    "IsI",
+    " c "
+  ],
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "c": { "item": "mekanism:advanced_control_circuit" },
+    "s": { "item": "mekanism:steel_casing" }
+  },
+  "result": {
+    "count": 1,
+    "id": "mekanism:osmium_compressor"
+  }
+}

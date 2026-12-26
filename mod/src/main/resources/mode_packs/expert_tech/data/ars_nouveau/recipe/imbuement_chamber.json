@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "pGp",
+    "A A",
+    "pGp"
+  ],
+  "key": {
+    "A": { "item": "minecraft:amethyst_shard" },
+    "G": { "item": "minecraft:gold_ingot" },
+    "p": { "item": "ars_nouveau:archwood_planks" }
+  },
+  "result": {
+    "count": 1,
+    "id": "ars_nouveau:imbuement_chamber"
+  }
+}

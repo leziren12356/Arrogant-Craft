@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " s ",
+    "sGs",
+    " s "
+  ],
+  "key": {
+    "G": { "item": "minecraft:gold_ingot" },
+    "s": { "tag": "c:ingots/steel" }
+  },
+  "result": {
+    "count": 4,
+    "id": "immersiveengineering:heavy_engineering"
+  }
+}

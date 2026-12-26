@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " P ",
+    "PsP",
+    " P "
+  ],
+  "key": {
+    "P": { "tag": "minecraft:planks" },
+    "s": { "item": "create:shaft" }
+  },
+  "result": {
+    "count": 1,
+    "id": "create:water_wheel"
+  }
+}

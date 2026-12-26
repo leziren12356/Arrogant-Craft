@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aga",
+    "glg",
+    "aga"
+  ],
+  "key": {
+    "a": { "item": "immersiveengineering:component_steel" },
+    "g": { "item": "ae2:quartz_glass" },
+    "l": { "item": "immersiveengineering:light_engineering" }
+  },
+  "result": {
+    "count": 1,
+    "id": "ae2:energy_acceptor"
+  }
+}

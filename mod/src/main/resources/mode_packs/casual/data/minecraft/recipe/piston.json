@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "PPP",
+    "KCK",
+    " R "
+  ],
+  "key": {
+    "C": { "item": "minecraft:copper_ingot" },
+    "K": { "item": "minecraft:cobblestone" },
+    "P": { "tag": "minecraft:planks" },
+    "R": { "item": "minecraft:redstone" }
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:piston"
+  }
+}

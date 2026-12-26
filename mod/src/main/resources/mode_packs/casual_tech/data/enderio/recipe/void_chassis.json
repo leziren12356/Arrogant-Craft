@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " I ",
+    "IaI",
+    " I "
+  ],
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "a": { "item": "arrogant_modes:dawn_alloy" }
+  },
+  "result": {
+    "count": 1,
+    "id": "enderio:void_chassis"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "btb",
+    "rar",
+    " h "
+  ],
+  "key": {
+    "a": { "item": "create:andesite_casing" },
+    "b": { "item": "create:brass_sheet" },
+    "h": { "item": "create:brass_hand" },
+    "r": { "item": "immersiveengineering:component_steel" },
+    "t": { "item": "create:electron_tube" }
+  },
+  "result": {
+    "count": 1,
+    "id": "create:deployer"
+  }
+}

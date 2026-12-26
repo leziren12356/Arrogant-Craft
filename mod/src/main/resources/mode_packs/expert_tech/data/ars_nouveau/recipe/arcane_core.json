@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "sGs",
+    "aba",
+    "sGs"
+  ],
+  "key": {
+    "G": { "item": "minecraft:gold_ingot" },
+    "a": { "item": "ars_nouveau:source_gem" },
+    "b": { "item": "create:brass_ingot" },
+    "s": { "item": "ars_nouveau:sourcestone" }
+  },
+  "result": {
+    "count": 1,
+    "id": "ars_nouveau:arcane_core"
+  }
+}

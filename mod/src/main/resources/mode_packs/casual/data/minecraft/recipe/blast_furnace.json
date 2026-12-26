@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " I ",
+    "IFI",
+    "BBB"
+  ],
+  "key": {
+    "B": { "item": "minecraft:stone" },
+    "F": { "item": "minecraft:furnace" },
+    "I": { "item": "minecraft:iron_ingot" }
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:blast_furnace"
+  }
+}

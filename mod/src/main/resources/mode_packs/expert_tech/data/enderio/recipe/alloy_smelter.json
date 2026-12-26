@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "afa",
+    "fvf",
+    "IOI"
+  ],
+  "key": {
+    "I": { "item": "immersiveengineering:component_steel" },
+    "O": { "item": "minecraft:obsidian" },
+    "a": { "item": "immersiveengineering:heavy_engineering" },
+    "f": { "item": "minecraft:blast_furnace" },
+    "v": { "item": "enderio:void_chassis" }
+  },
+  "result": {
+    "count": 1,
+    "id": "enderio:alloy_smelter"
+  }
+}

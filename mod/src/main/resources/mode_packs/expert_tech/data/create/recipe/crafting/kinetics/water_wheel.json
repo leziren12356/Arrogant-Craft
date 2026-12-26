@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PaP",
+    "PsP",
+    "PaP"
+  ],
+  "key": {
+    "P": { "tag": "minecraft:planks" },
+    "a": { "item": "immersiveengineering:component_iron" },
+    "s": { "item": "create:shaft" }
+  },
+  "result": {
+    "count": 1,
+    "id": "create:water_wheel"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "NaN",
+    "aba",
+    "NaN"
+  ],
+  "key": {
+    "N": { "item": "minecraft:netherite_ingot" },
+    "a": { "item": "arrogant_modes:chaos_crystal" },
+    "b": { "item": "minecraft:beacon" }
+  },
+  "result": {
+    "count": 1,
+    "id": "arrogant_modes:chaos_ring"
+  }
+}
