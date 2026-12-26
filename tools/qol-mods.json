@@ -1,0 +1,192 @@
+[
+  {
+    "id": "controlling",
+    "side": "client",
+    "version": "19.0.7",
+    "file": "Controlling-neoforge-1.21.1-19.0.7.jar",
+    "sha512": "b7d2cec22a40642db9669fedd054a0277fb1f5c7750a89b5fbb3fabeae33e2a21ef1d89d1e87892c0b46fdaa4bdd4e74087bf375bf1d3f22f1492efa5406f916",
+    "page": "https://modrinth.com/mod/controlling/version/oxEkNE0l",
+    "urls": [
+      "https://cdn.modrinth.com/data/xv94TkTM/versions/oxEkNE0l/Controlling-neoforge-1.21.1-19.0.7.jar",
+      "https://edge.forgecdn.net/files/9874/881/Controlling-neoforge-1.21.1-19.0.7.jar",
+      "https://files.feed-the-beast.com/blob/b4/b4bb29c55f9ae6569464a79c3fa88dd026e2e06e718dd2b853d2ffd8a30a90f3.jar"
+    ]
+  },
+  {
+    "id": "searchables",
+    "side": "client",
+    "version": "1.0.2",
+    "file": "Searchables-neoforge-1.21.1-1.0.2.jar",
+    "sha512": "d0824bac1900142ac9a53e68f7ec3b4c0d33d9366bbd3f1d0d93eed860e5eb6b5e6f5a215a69bfffa70bcb48573ff49b5a12bbaa96096ceac6636000d506027a",
+    "page": "https://modrinth.com/mod/searchables/version/iEE85X0w",
+    "urls": [
+      "https://cdn.modrinth.com/data/fuuu3xnx/versions/iEE85X0w/Searchables-neoforge-1.21.1-1.0.2.jar",
+      "https://edge.forgecdn.net/files/5831/692/Searchables-neoforge-1.21.1-1.0.2.jar",
+      "https://files.feed-the-beast.com/blob/c2/c23c2a289cc5b96b8e61f039d7d04ea030da98e1464dafb1ebc8edefdccfecb0.jar"
+    ]
+  },
+  {
+    "id": "extremesoundmuffler",
+    "side": "client",
+    "version": "4.07",
+    "file": "ExtremeSoundMuffler-4.07_NeoForge-1.21.1.jar",
+    "sha512": "3f88a8f19e52bfb5a2be4a05209836ec796443354b939d45c3b5ba2d6659a514a633923d9e678fea5b43aae37f9ff1e437caf4e331b56d21f0c88504887407cd",
+    "page": "https://modrinth.com/mod/extreme_sound_muffler/version/KM1ZKFXI",
+    "urls": [
+      "https://cdn.modrinth.com/data/5IIKsxiL/versions/KM1ZKFXI/ExtremeSoundMuffler-4.07_NeoForge-1.21.1.jar",
+      "https://edge.forgecdn.net/files/10188/149/ExtremeSoundMuffler-4.07_NeoForge-1.21.1.jar",
+      "https://files.feed-the-beast.com/blob/17/17efe770d06c7749cc7b087ad85c2e43839c285e0a973c05b8b4a00f83147c31.jar"
+    ]
+  },
+  {
+    "id": "clientsort",
+    "side": "client",
+    "version": "3.89.2",
+    "file": "clientsort-neoforge-3.89.2+1.21.1.jar",
+    "sha512": "64fbd0f381e01c698569c1e292c6aa0699c3c685eca824124f674d03aaebc55bda5c879864061809dfdbc89fd2203c166f719edcb811a6b3cf71a9480647b589",
+    "page": "https://modrinth.com/mod/clientsort/version/2c4hM8Ut",
+    "urls": [
+      "https://cdn.modrinth.com/data/K0AkAin6/versions/2c4hM8Ut/clientsort-neoforge-3.89.2%2B1.21.1.jar"
+    ]
+  },
+  {
+    "id": "embeddium",
+    "side": "client",
+    "version": "1.0.15+mc1.21.1",
+    "file": "embeddium-1.0.15+mc1.21.1.jar",
+    "sha512": "d073cf52dcf2aeec3ac9f746d4571c7b4b1ad746fa11d4bcc5a21a264ae3119ac6d341d08cc9a70042cf0ddffc3b3ef3329ed30217035d4551c9d6788b6dc1e6",
+    "page": "https://modrinth.com/mod/embeddium/version/J7b96IEd",
+    "urls": [
+      "https://cdn.modrinth.com/data/sk9rgfiA/versions/J7b96IEd/embeddium-1.0.15%2Bmc1.21.1.jar",
+      "https://edge.forgecdn.net/files/6118/392/embeddium-1.0.15%2bmc1.21.1.jar",
+      "https://files.feed-the-beast.com/blob/6a/6a0f731f3e4b7fe7bb2d1d2006b9f4ba8e4295218c18a0a1fde7bba4e14c58eb.jar"
+    ]
+  },
+  {
+    "id": "immediatelyfast",
+    "side": "client",
+    "version": "1.6.15+1.21.1",
+    "file": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+    "sha512": "c115cad7b060373fc597aae08c685e2d56f173b88b792a4a2c229e222f8da293b99865e9553cf716483d3c3d6a18f31c51c5dd55be22d4625ed2c962d7b94fd0",
+    "page": "https://modrinth.com/mod/immediatelyfast/version/EJzmEPZV",
+    "urls": [
+      "https://cdn.modrinth.com/data/5ZwdcRci/versions/EJzmEPZV/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar",
+      "https://edge.forgecdn.net/files/9165/518/ImmediatelyFast-NeoForge-1.6.15%2b1.21.1.jar",
+      "https://files.feed-the-beast.com/blob/da/dabe3afcc1549bd1c7ea118313d09554c770f647fd20c82c6a5bee27fa2f6b99.jar"
+    ]
+  },
+  {
+    "id": "chat_heads",
+    "side": "client",
+    "version": "0.15.7",
+    "file": "chat_heads-0.15.7-neoforge-1.21.jar",
+    "sha512": "97ec4a08ffe54917591e7e05ba5ed9359e591719e4f3246745de36923a8080e68332aff28be437997c40a215b7aebc3537df892c99db4de6a5348ac7b4995144",
+    "page": "https://modrinth.com/mod/chat-heads/version/ZPylso9i",
+    "urls": [
+      "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/ZPylso9i/chat_heads-0.15.7-neoforge-1.21.jar"
+    ]
+  },
+  {
+    "id": "colorfulhearts",
+    "side": "client",
+    "version": "10.5.9",
+    "file": "colorfulhearts-neoforge-1.21.1-10.5.9.jar",
+    "sha512": "4791dddc6932a74c28a5e58b51865c09a6be0715bf235eb4d95a050a9130b4013cf4883d35f7c7ccea6997534a0e3cd0e5ec59b79acc8ce01f52d230d476a889",
+    "page": "https://modrinth.com/mod/colorful-hearts/version/us0gze50",
+    "urls": [
+      "https://cdn.modrinth.com/data/wQfMUdZT/versions/us0gze50/colorfulhearts-neoforge-1.21.1-10.5.9.jar",
+      "https://edge.forgecdn.net/files/6830/399/colorfulhearts-neoforge-1.21.1-10.5.9.jar",
+      "https://files.feed-the-beast.com/blob/f4/f4d6aaa0870334a3b88f5e1279502d8d198b674c70ad67fb2d4be813028cce9b.jar"
+    ]
+  },
+  {
+    "id": "ambientenvironment",
+    "side": "client",
+    "version": "18.0.0.2",
+    "file": "AmbientEnvironment-neoforge-1.21.1-18.0.0.2.jar",
+    "sha512": "aad91081e677097847ad847463717fdb77abf32a1a27176b019fa919ba505a3ab01b6d06c30d63da800a0b5b490be3cf5a7cf80f2193b6a8394a4249ba2cfeaa",
+    "page": "https://modrinth.com/mod/ambient-environment/version/N7jam3SN",
+    "urls": [
+      "https://cdn.modrinth.com/data/DyTvM1dv/versions/N7jam3SN/AmbientEnvironment-neoforge-1.21.1-18.0.0.2.jar",
+      "https://edge.forgecdn.net/files/5799/489/AmbientEnvironment-neoforge-1.21.1-18.0.0.2.jar",
+      "https://files.feed-the-beast.com/blob/0a/0acb411202abc7074708442c397cef48e019f0057f92f8ebf8f5e9c5c0f605e5.jar"
+    ]
+  },
+  {
+    "id": "findme",
+    "side": "both",
+    "version": "3.3.5",
+    "file": "findme-3.3.5-neoforge.jar",
+    "sha512": "ff89ef86766eb17cedb14bb636028f1681f3afea190e593defce023e1178b3bb5c3d26b2701ad8edaeaf4d10ceb84c037d84372f60d73e7564380c07275ff092",
+    "page": "https://modrinth.com/mod/findme/version/wDtgcjdW",
+    "urls": [
+      "https://cdn.modrinth.com/data/rEuzehyH/versions/wDtgcjdW/findme-3.3.5-neoforge.jar",
+      "https://edge.forgecdn.net/files/9617/696/findme-3.3.5-neoforge.jar",
+      "https://files.feed-the-beast.com/blob/23/238190a7c3f88570747524111dcf8c7611a1c7c2661faa4117e444210b2a5ef4.jar"
+    ]
+  },
+  {
+    "id": "craftingtweaks",
+    "side": "both",
+    "version": "21.1.11",
+    "file": "craftingtweaks-neoforge-1.21.1-21.1.11.jar",
+    "sha512": "e1869211c2e037bdaadbe9b9f592d4ccfb7ab94d7ba6803629d6525945edc05db973db6bd7568f2af4550ae4616ae6cbb832e1684412ba439d37f523b564d9a7",
+    "page": "https://modrinth.com/mod/crafting-tweaks/version/IhkQpEve",
+    "urls": [
+      "https://cdn.modrinth.com/data/DMu0oBKf/versions/IhkQpEve/craftingtweaks-neoforge-1.21.1-21.1.11.jar",
+      "https://edge.forgecdn.net/files/8697/50/craftingtweaks-neoforge-1.21.1-21.1.11.jar",
+      "https://files.feed-the-beast.com/blob/a4/a4df63878ca38e75ccee5536ce552cea9f3b9431afd19242c69f3384757c4d65.jar"
+    ]
+  },
+  {
+    "id": "modernfix",
+    "side": "both",
+    "version": "5.28.0+mc1.21.1",
+    "file": "modernfix-neoforge-5.28.0+mc1.21.1.jar",
+    "sha512": "360e6f10ca3c88c65d3a579a17990bb9a385221376948e69b07856f71400b283815b746b7e8c844a1cb53830a2bf34fb7d4f2f060fda46a8355f45b3a2b88d90",
+    "page": "https://modrinth.com/mod/modernfix/version/bxqTIGhS",
+    "urls": [
+      "https://cdn.modrinth.com/data/nmDcB62a/versions/bxqTIGhS/modernfix-neoforge-5.28.0%2Bmc1.21.1.jar",
+      "https://edge.forgecdn.net/files/9861/439/modernfix-neoforge-5.28.0-mc1.21.1.jar",
+      "https://files.feed-the-beast.com/blob/d5/d573f7b92a558375374256a27b60690a43528426117b1f75bfdb484c2f10cb76.jar"
+    ]
+  },
+  {
+    "id": "clumps",
+    "side": "both",
+    "version": "19.0.0.1",
+    "file": "Clumps-neoforge-1.21.1-19.0.0.1.jar",
+    "sha512": "314d8d8e640d73041f27e0f3f2cad7aad8b4c77dbd7fb31700ef7760362261f77085eed5289555c725d99c3f47a114e7290cd608f39c9f0f12ef74958463bdcc",
+    "page": "https://modrinth.com/mod/clumps/version/jo7lDoK4",
+    "urls": [
+      "https://cdn.modrinth.com/data/Wnxd13zP/versions/jo7lDoK4/Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "https://edge.forgecdn.net/files/5623/731/Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "https://files.feed-the-beast.com/blob/3b/3b751d662c05c0f0a327423789cdbcdf6df9ef06afa94345ca783c10b25940c1.jar"
+    ]
+  },
+  {
+    "id": "framedblocks",
+    "side": "both",
+    "version": "10.6.3",
+    "file": "FramedBlocks-10.6.3.jar",
+    "sha512": "2ee94e3591e4b117d4dcece53e411788f89a1e752867af54ff56e9dac2391a3a1663489430fe706de820153bdf1ae6fda1bc01fe050ef5386cf01fc1d9b96917",
+    "page": "https://modrinth.com/mod/framedblocks/version/5g0Yxvfb",
+    "urls": [
+      "https://cdn.modrinth.com/data/wbgfS34j/versions/5g0Yxvfb/FramedBlocks-10.6.3.jar",
+      "https://edge.forgecdn.net/files/9137/677/FramedBlocks-10.6.3.jar",
+      "https://files.feed-the-beast.com/blob/4c/4ce97c4cb1baf2d226bc6db9df7a0cf3f0dfba0ffee4728536c2df333db60176.jar"
+    ]
+  },
+  {
+    "id": "simplylight",
+    "side": "both",
+    "version": "1.5.3",
+    "file": "simplylight-1.5.3+1.21.1-b4.jar",
+    "sha512": "52b5f4c76edd388a30f8fe7cf08d9ee4cc5bf4d321c0b671df7a47fd548e9f8285ab9415902240206c1cfd04810424257d03e73eb5ab3a5c5a7d35bde311a081",
+    "page": "https://www.curseforge.com/minecraft/mc-mods/simply-light/files/6219029",
+    "urls": [
+      "https://edge.forgecdn.net/files/6219/29/simplylight-1.5.3%2b1.21.1-b4.jar",
+      "https://files.feed-the-beast.com/blob/9b/9b77931cfe8910ef884ceed2643b6bfc46f6424a783bee1b963b7edab33d9dd9.jar"
+    ]
+  }
+]
